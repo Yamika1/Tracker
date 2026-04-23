@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Tracker</string>
+    <string name="welcome_to_the_tracker">Welcome to the Tracker</string>
+    <string name="name">Name</string>
+    <string name="please_enter_your_password">Please enter your password</string>
+    <string name="click_here_to_login">Click here to Login</string>
+    <string name="please_enter_your_name">Please enter your name</string>
+    <string name="don_t_have_an_account_click_here">Don\'t have an account? Click here</string>
+    <string name="register_page">Register Page</string>
+    <string name="please_enter_your_passwords">Please enter your password</string>
+    <string name="please_confirm_your_password">Please confirm your password</string>
+    <string name="register_your_account">Register your account</string>
+    <string name="already_have_an_account_click_here">Already have an account? Click here</string>
+    <string name="please_enter_your_names">Please enter your name</string>
+    <string name="don_t_have_an_account_register_here">don\'t have an account? Register here</string>
+</resources>
