@@ -1,6 +1,7 @@
 package com.example.tracker
 
-import Data.database.AppDatabase
+import data.database.AppDatabase
+import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
@@ -8,7 +9,6 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.collection.emptyLongSet
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
@@ -45,6 +45,9 @@ class Register : AppCompatActivity() {
 
         // initialize the database
         db = AppDatabase.getDatabase(this) // initializing the database
+
+
+        addDefaultUser() //function to add a default user
 
         // button click event
         // when the user clicks the register button, it will activate the code within
@@ -121,13 +124,29 @@ class Register : AppCompatActivity() {
 
         }
     }
+    // this function ensures that there is always an admin user
+    private fun addDefaultUser(){
+        lifecycleScope.launch {
+            //check if admin already exists
+            var existingUser = db.userDao().getUserByUsername("admin")
+            if(existingUser == null){
+                // if not, insert the default admin user
+                db.userDao().insertUser(
+                    User(userName = "admin", password= "1234")
+                )
+            }
+        }
+    }
     private fun clearFields(){
 
-
-
+val intent = Intent(this, MainActivity::class.java)
+startActivity(intent)
+        finish() // closes the current screen
     }
 
     private fun openLoginScreen(){
-
+        editTextText2.text.clear()
+        editTextTextPassword2.text.clear()
+        editTextTextPassword3.text.clear()
     }
 }

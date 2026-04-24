@@ -12,6 +12,15 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Tracker">
         <activity
+            android:name=".Reports"
+            android:exported="false" />
+        <activity
+            android:name=".Expenses"
+            android:exported="false" />
+        <activity
+            android:name=".Home"
+            android:exported="false" />
+        <activity
             android:name=".Register"
             android:exported="false" />
         <activity

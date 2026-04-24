@@ -1,4 +1,4 @@
-package Data.dao
+package data.dao
 
 import androidx.room.Dao
 import androidx.room.Insert
@@ -9,10 +9,10 @@ import com.example.tracker.data.MonthlyGoal
 @Dao
 interface MonthlyDao {
     @Insert
-    suspend fun insertGoal(expense: MonthlyGoal)
+    suspend fun insertGoal(goal: MonthlyGoal)
 
     @Update()
-    suspend fun updateGoal():List<MonthlyGoal>
+    suspend fun updateGoal(goal:MonthlyGoal)
 
     @Query("SELECT * FROM monthly_goals LIMIT 1")
     suspend fun getGoal():MonthlyGoal?

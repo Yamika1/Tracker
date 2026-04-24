@@ -8,7 +8,7 @@ import androidx.room.PrimaryKey
 data class Expense(
 
     @PrimaryKey(autoGenerate = true)
-    val id:Id =0,
+    val id: Int =0,
     val category:String,
     val amount: Double,
     val date:String,

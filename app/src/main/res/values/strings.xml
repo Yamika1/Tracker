@@ -13,4 +13,26 @@
     <string name="already_have_an_account_click_here">Already have an account? Click here</string>
     <string name="please_enter_your_names">Please enter your name</string>
     <string name="don_t_have_an_account_register_here">don\'t have an account? Register here</string>
+    <string name="analyser">Analyser</string>
+    <string name="welcome_user">Welcome, User</string>
+    <string name="expenses">Expenses</string>
+    <string name="reports">Reports</string>
+    <string name="logout">Logout</string>
+    <string name="managing">Managing</string>
+    <string name="enter_your_category">Enter your category</string>
+    <string name="enter_amount">Enter amount</string>
+    <string name="enter_the_date">Enter the date</string>
+    <string name="enter_the_description">Enter the description</string>
+    <string name="add_a_photo">Add a photo</string>
+    <string name="save">Save</string>
+    <string name="save1">Save</string>
+    <string name="enter_a_minimum_goal">Enter a minimum goal</string>
+    <string name="enter_the_maximum_monthly_goal">Enter the maximum monthly goal</string>
+    <string name="monthly_goals">Monthly Goals</string>
+    <string name="reports2">Reports</string>
+    <string name="enter_a_starting_date">Enter a starting date</string>
+    <string name="enter_a_ending_date">Enter a ending date</string>
+    <string name="filter_expenses">Filter expenses</string>
+    <string name="total_r0_00">Total: R0.00</string>
+    <string name="expenses_will_appear_here">Expenses will appear here</string>
 </resources>

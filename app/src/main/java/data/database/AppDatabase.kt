@@ -1,8 +1,8 @@
-package Data.database
+package data.database
 
-import Data.dao.ExpenseDao
-import Data.dao.MonthlyDao
-import Data.dao.UserDao
+import data.dao.ExpenseDao
+import data.dao.MonthlyDao
+import data.dao.UserDao
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import com.example.tracker.data.MonthlyGoal

@@ -9,6 +9,6 @@ data class MonthlyGoal(
     @PrimaryKey(autoGenerate = true)
 
     val id:Int=0,
-    val minGoal = Double,
+    val minGoal: Double,
     val maxGoal: Double
 )
